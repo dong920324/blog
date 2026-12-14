@@ -6,6 +6,7 @@ title: 智東的雲端學習筆記
 
 ## 文章
 
+- [[cicd-pipeline|CI/CD 是什麼：把程式碼變成能上線的產品]]
 - [[github-actions-intro|GitHub Actions 入門：把部署交給自動化]]
 
 ## 怎麼逛

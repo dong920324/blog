@@ -25,7 +25,7 @@
 
 ## 標籤分類
 
-**主題**：`DevOps`、`Kubernetes`、`VMware`（含 ESXi／vCenter）、`Linux`、`網路`、`AWS`
+**主題**：`DevOps`、`CI/CD`、`Kubernetes`、`VMware`（含 ESXi／vCenter）、`Linux`、`網路`、`AWS`
 
 **類型**：`課堂筆記`、`實作教學`、`學習心得`
 

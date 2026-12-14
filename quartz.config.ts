@@ -14,7 +14,6 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: null,
     locale: "zh-TW",
-    // TODO: 把 USERNAME 換成你的 GitHub 帳號，repo 名稱不是 blog 的話也要一起改（不要加 https://）
     baseUrl: "dong920324.github.io/blog",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",

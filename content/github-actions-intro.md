@@ -16,4 +16,6 @@ GitHub Actions 是 GitHub 內建的自動化服務：只要 repo 發生某件事
 
 這就是 CI/CD 的實作：文章或程式碼 push 上去，建置和上線全部自動完成。這個部落格就是用它把 Obsidian 筆記轉成網頁，再發佈到 GitHub Pages。
 
+想先了解整體概念，可以看 [[cicd-pipeline|CI/CD 是什麼]]。
+
 回到 [[index|首頁]] 看更多文章。
